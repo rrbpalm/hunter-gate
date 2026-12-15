@@ -39,6 +39,17 @@ hunter_add_version(
     PACKAGE_NAME
     OpenCV
     VERSION
+    "rrb-4.5.3-p0"
+    URL
+    "https://github.com/rrbpalm/opencv/archive/refs/tags/rrb-4.5.3-p0.tar.gz"
+    SHA1
+    6ab074db399ddbc1cfd9038c11dcd43775fc4fba
+)
+
+hunter_add_version(
+    PACKAGE_NAME
+    OpenCV
+    VERSION
     "4.5.3-p0"
     URL
     "https://github.com/cpp-pm/opencv/archive/refs/tags/v4.5.3-p0.tar.gz"
@@ -132,17 +143,6 @@ hunter_add_version(
     "https://github.com/hunter-packages/opencv/archive/v3.4.3-p1.tar.gz"
     SHA1
     3589a7f19fdaef200091231c4255c5e5bb70b217
-)
-
-hunter_add_version(
-    PACKAGE_NAME
-    OpenCV
-    VERSION
-    "4.5.3-p0"
-    URL
-    "https://github.com/cpp-pm/opencv/archive/refs/tags/v4.5.3-p0.tar.gz"
-    SHA1
-    6a6cace284822117a5c3f48f2faa5bd0f6123759
 )
 
 hunter_add_version(
